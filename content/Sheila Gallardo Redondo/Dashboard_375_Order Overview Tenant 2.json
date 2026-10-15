@@ -1236,6 +1236,7 @@
         "filters": null,
         "times_used": 0
       },
+      "vis_element_id": null,
       "can": {
         "create": true,
         "destroy": true,
@@ -1340,6 +1341,7 @@
         "filters": null,
         "times_used": 0
       },
+      "vis_element_id": null,
       "can": {
         "create": true,
         "destroy": true,
@@ -1531,6 +1533,7 @@
   "layout_granularity": null,
   "preserve_desktop_layout": false,
   "tile_filter_information": "",
+  "style": null,
   "download_settings": null,
   "unused_content_schedule": null,
   "can": {
