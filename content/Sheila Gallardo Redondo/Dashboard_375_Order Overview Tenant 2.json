@@ -84,7 +84,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -100,16 +99,28 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "3120",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+
+            ]
+          }
+        ],
         "sorts": [
 
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "RFsXD6XgVjpf3hRkvc3f4FbfcNfK4nGz",
         "query": {
           "view": "order_items",
           "fields": [
@@ -191,18 +202,7 @@
           "conditional_formatting_include_nulls": false,
           "type": "single_value",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-
-            ]
-          }
-        ],
-        "query_id": "RFsXD6XgVjpf3hRkvc3f4FbfcNfK4nGz"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
@@ -241,6 +241,21 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
+      "filter_id": null,
+      "refresh_interval": null,
+      "refresh_interval_to_i": null,
+      "result_maker_id": "3154",
+      "subtitle_text": null,
+      "title": "Total Orders - Tenant 2",
+      "title_hidden": false,
+      "title_text": null,
+      "type": "vis",
+      "alert_count": 0,
+      "rich_content_json": null,
+      "title_text_as_html": null,
+      "subtitle_text_as_html": null,
+      "extension_id": null,
+      "aria_description": null,
       "query": {
         "view": "order_items",
         "fields": [
@@ -311,31 +326,27 @@
           "use_custom_fields": true
         }
       },
-      "filter_id": null,
-      "refresh_interval": null,
-      "refresh_interval_to_i": null,
-      "result_maker_id": "3154",
-      "subtitle_text": null,
-      "title": "Total Orders - Tenant 2",
-      "title_hidden": false,
-      "title_text": null,
-      "type": "vis",
-      "alert_count": 0,
-      "rich_content_json": null,
-      "title_text_as_html": null,
-      "subtitle_text_as_html": null,
-      "extension_id": null,
-      "aria_description": null,
       "query_id": "qSD4M6cfT6GKGVkD6qp7CnSSP3rY32S8",
       "result_maker": {
         "id": "3154",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+
+            ]
+          }
+        ],
         "sorts": [
 
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "qSD4M6cfT6GKGVkD6qp7CnSSP3rY32S8",
         "query": {
           "view": "order_items",
           "fields": [
@@ -418,18 +429,7 @@
           "conditional_formatting_include_nulls": false,
           "type": "single_value",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-
-            ]
-          }
-        ],
-        "query_id": "qSD4M6cfT6GKGVkD6qp7CnSSP3rY32S8"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
@@ -468,7 +468,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -484,16 +483,28 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "3122",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+
+            ]
+          }
+        ],
         "sorts": [
 
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "pWMsCSvCVDgnvkXjNgbM8DMy7BgvkCbd",
         "query": {
           "view": "order_items",
           "fields": [
@@ -575,18 +586,7 @@
           "conditional_formatting_include_nulls": false,
           "type": "single_value",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-
-            ]
-          }
-        ],
-        "query_id": "pWMsCSvCVDgnvkXjNgbM8DMy7BgvkCbd"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
@@ -625,7 +625,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -641,16 +640,28 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "3123",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+
+            ]
+          }
+        ],
         "sorts": [
 
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "sDPhyVqWNTGX4Z3wn8F2ZN3JTtp4mFnt",
         "query": {
           "view": "order_items",
           "fields": [
@@ -732,18 +743,7 @@
           "conditional_formatting_include_nulls": false,
           "type": "single_value",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-
-            ]
-          }
-        ],
-        "query_id": "sDPhyVqWNTGX4Z3wn8F2ZN3JTtp4mFnt"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
@@ -782,7 +782,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -798,16 +797,35 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "3125",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "Status",
+                "field": "order_items.status"
+              },
+              {
+                "dashboard_filter_name": "Date",
+                "field": "order_items.created_date"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "order_items.created_month desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "GCvJc8gDDx7wdkQjkCFsFvHf8B7RyvGd",
         "query": {
           "view": "order_items",
           "fields": [
@@ -921,25 +939,7 @@
           "interpolation": "linear",
           "type": "looker_line",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "Status",
-                "field": "order_items.status"
-              },
-              {
-                "dashboard_filter_name": "Date",
-                "field": "order_items.created_date"
-              }
-            ]
-          }
-        ],
-        "query_id": "GCvJc8gDDx7wdkQjkCFsFvHf8B7RyvGd"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
@@ -978,7 +978,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -994,16 +993,35 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "3126",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "Status",
+                "field": "order_items.status"
+              },
+              {
+                "dashboard_filter_name": "Date",
+                "field": "order_items.created_date"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "order_items.total_sale_price desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "35cdyDW6sfzR3YTQktw8qKCkcXpJCs4D",
         "query": {
           "view": "order_items",
           "fields": [
@@ -1101,25 +1119,7 @@
           "conditional_formatting_include_nulls": false,
           "type": "looker_grid",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "Status",
-                "field": "order_items.status"
-              },
-              {
-                "dashboard_filter_name": "Date",
-                "field": "order_items.created_date"
-              }
-            ]
-          }
-        ],
-        "query_id": "35cdyDW6sfzR3YTQktw8qKCkcXpJCs4D"
+        }
       },
       "certification_metadata": null,
       "image_id": null,

@@ -84,6 +84,21 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
+      "filter_id": null,
+      "refresh_interval": null,
+      "refresh_interval_to_i": null,
+      "result_maker_id": "3161",
+      "subtitle_text": null,
+      "title": "Total Registered Users",
+      "title_hidden": false,
+      "title_text": null,
+      "type": "vis",
+      "alert_count": 0,
+      "rich_content_json": null,
+      "title_text_as_html": null,
+      "subtitle_text_as_html": null,
+      "extension_id": null,
+      "aria_description": null,
       "query": {
         "view": "order_items",
         "fields": [
@@ -145,31 +160,30 @@
           "use_custom_fields": true
         }
       },
-      "filter_id": null,
-      "refresh_interval": null,
-      "refresh_interval_to_i": null,
-      "result_maker_id": "3161",
-      "subtitle_text": null,
-      "title": "Total Registered Users",
-      "title_hidden": false,
-      "title_text": null,
-      "type": "vis",
-      "alert_count": 0,
-      "rich_content_json": null,
-      "title_text_as_html": null,
-      "subtitle_text_as_html": null,
-      "extension_id": null,
-      "aria_description": null,
       "query_id": "wKhtK6vsCyCfvpQrxK6whCrmYqyzCsjf",
       "result_maker": {
         "id": "3161",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "country_filter",
+                "field": "users.country"
+              }
+            ]
+          }
+        ],
         "sorts": [
 
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "wKhtK6vsCyCfvpQrxK6whCrmYqyzCsjf",
         "query": {
           "view": "order_items",
           "fields": [
@@ -235,21 +249,7 @@
           "show_single_value_title": true,
           "show_view_names": false,
           "type": "single_value"
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "country_filter",
-                "field": "users.country"
-              }
-            ]
-          }
-        ],
-        "query_id": "wKhtK6vsCyCfvpQrxK6whCrmYqyzCsjf"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
@@ -288,6 +288,21 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
+      "filter_id": null,
+      "refresh_interval": null,
+      "refresh_interval_to_i": null,
+      "result_maker_id": "3162",
+      "subtitle_text": null,
+      "title": "Users by Age Tier",
+      "title_hidden": false,
+      "title_text": null,
+      "type": "vis",
+      "alert_count": 0,
+      "rich_content_json": null,
+      "title_text_as_html": null,
+      "subtitle_text_as_html": null,
+      "extension_id": null,
+      "aria_description": null,
       "query": {
         "view": "order_items",
         "fields": [
@@ -349,31 +364,30 @@
           "use_custom_fields": true
         }
       },
-      "filter_id": null,
-      "refresh_interval": null,
-      "refresh_interval_to_i": null,
-      "result_maker_id": "3162",
-      "subtitle_text": null,
-      "title": "Users by Age Tier",
-      "title_hidden": false,
-      "title_text": null,
-      "type": "vis",
-      "alert_count": 0,
-      "rich_content_json": null,
-      "title_text_as_html": null,
-      "subtitle_text_as_html": null,
-      "extension_id": null,
-      "aria_description": null,
       "query_id": "wjZQJnXpQhwKmPQMYJqrrP8QgVgvMTBG",
       "result_maker": {
         "id": "3162",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "country_filter",
+                "field": "users.country"
+              }
+            ]
+          }
+        ],
         "sorts": [
 
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "wjZQJnXpQhwKmPQMYJqrrP8QgVgvMTBG",
         "query": {
           "view": "order_items",
           "fields": [
@@ -438,21 +452,7 @@
         "vis_config": {
           "show_view_names": false,
           "type": "looker_column"
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "country_filter",
-                "field": "users.country"
-              }
-            ]
-          }
-        ],
-        "query_id": "wjZQJnXpQhwKmPQMYJqrrP8QgVgvMTBG"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
@@ -491,6 +491,21 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
+      "filter_id": null,
+      "refresh_interval": null,
+      "refresh_interval_to_i": null,
+      "result_maker_id": "3163",
+      "subtitle_text": null,
+      "title": "Gender Split",
+      "title_hidden": false,
+      "title_text": null,
+      "type": "vis",
+      "alert_count": 0,
+      "rich_content_json": null,
+      "title_text_as_html": null,
+      "subtitle_text_as_html": null,
+      "extension_id": null,
+      "aria_description": null,
       "query": {
         "view": "order_items",
         "fields": [
@@ -553,31 +568,30 @@
           "use_custom_fields": true
         }
       },
-      "filter_id": null,
-      "refresh_interval": null,
-      "refresh_interval_to_i": null,
-      "result_maker_id": "3163",
-      "subtitle_text": null,
-      "title": "Gender Split",
-      "title_hidden": false,
-      "title_text": null,
-      "type": "vis",
-      "alert_count": 0,
-      "rich_content_json": null,
-      "title_text_as_html": null,
-      "subtitle_text_as_html": null,
-      "extension_id": null,
-      "aria_description": null,
       "query_id": "8jftNg7PkYBvJXN4s3cy68tr4KPNbY8r",
       "result_maker": {
         "id": "3163",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "country_filter",
+                "field": "users.country"
+              }
+            ]
+          }
+        ],
         "sorts": [
 
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "8jftNg7PkYBvJXN4s3cy68tr4KPNbY8r",
         "query": {
           "view": "order_items",
           "fields": [
@@ -644,21 +658,7 @@
           "label_type": "labPer",
           "show_view_names": false,
           "type": "looker_pie"
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "country_filter",
-                "field": "users.country"
-              }
-            ]
-          }
-        ],
-        "query_id": "8jftNg7PkYBvJXN4s3cy68tr4KPNbY8r"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
@@ -697,6 +697,21 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
+      "filter_id": null,
+      "refresh_interval": null,
+      "refresh_interval_to_i": null,
+      "result_maker_id": "3164",
+      "subtitle_text": null,
+      "title": "Top 10 Cities",
+      "title_hidden": false,
+      "title_text": null,
+      "type": "vis",
+      "alert_count": 0,
+      "rich_content_json": null,
+      "title_text_as_html": null,
+      "subtitle_text_as_html": null,
+      "extension_id": null,
+      "aria_description": null,
       "query": {
         "view": "order_items",
         "fields": [
@@ -759,31 +774,30 @@
           "use_custom_fields": true
         }
       },
-      "filter_id": null,
-      "refresh_interval": null,
-      "refresh_interval_to_i": null,
-      "result_maker_id": "3164",
-      "subtitle_text": null,
-      "title": "Top 10 Cities",
-      "title_hidden": false,
-      "title_text": null,
-      "type": "vis",
-      "alert_count": 0,
-      "rich_content_json": null,
-      "title_text_as_html": null,
-      "subtitle_text_as_html": null,
-      "extension_id": null,
-      "aria_description": null,
       "query_id": "Thn3qgfBFCXFRRRSktRdCm4NfVWTqstJ",
       "result_maker": {
         "id": "3164",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "base_project",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "country_filter",
+                "field": "users.country"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "users.count desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "Thn3qgfBFCXFRRRSktRdCm4NfVWTqstJ",
         "query": {
           "view": "order_items",
           "fields": [
@@ -849,21 +863,7 @@
         "vis_config": {
           "show_view_names": false,
           "type": "looker_grid"
-        },
-        "filterables": [
-          {
-            "model": "base_project",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "country_filter",
-                "field": "users.country"
-              }
-            ]
-          }
-        ],
-        "query_id": "Thn3qgfBFCXFRRRSktRdCm4NfVWTqstJ"
+        }
       },
       "certification_metadata": null,
       "image_id": null,
